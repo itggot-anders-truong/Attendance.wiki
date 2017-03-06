@@ -1,1 +1,1 @@
-.
+Appen Attendance är en teacher-student förhållande app. Det inriktar sig alltså dem som håller en projekt och dem som gör en inlämning på projekten. T.ex som lärare och elev eller chef och anställda. Appen är dock mest inriktad till elever som behöver ta närvaro till lektioner och som en projekthanteringsapp som påminner om olika prov eller inlämningar.
