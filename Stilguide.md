@@ -27,4 +27,4 @@
 * Ger maincontent en svart färg med opacitet 50%
 
 ## Länkar och menyer:
-Marginal åt vänster: 76px
+* Marginal åt vänster: 76px
